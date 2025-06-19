@@ -1,0 +1,11 @@
+----------------8<-------------[ START TEST 
+        🔎 YOUR OUTPUT:
+microshell/microshell.c: In function ‘main’:
+microshell/microshell.c:66:10: error: ‘pi’ undeclared (first use in this function); did you mean ‘pip’?
+   66 |     dup2(pi[0],0);
+      |          ^~
+      |          pip
+microshell/microshell.c:66:10: note: each undeclared identifier is reported only once for each function it appears in
+
+        ❌ COMPILATION ERROR
+----------------8<------------- END TEST ]
